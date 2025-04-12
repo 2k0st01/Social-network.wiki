@@ -1,4 +1,4 @@
-```markdown
+```bash
 # 🚀 Setup & Run
 
 This guide will help you run the project locally using Docker and Docker Compose.  
