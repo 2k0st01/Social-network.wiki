@@ -1,4 +1,5 @@
-
+### [🔙 BACK TO HOME](Home)
+---
 # 🚀 Setup & Run
 
 This guide will help you run the project locally using **Docker** and **Docker Compose**.  
@@ -64,19 +65,5 @@ Other services are accessible through the gateway and service discovery.
 
 ---
 
-## 🧪 Testing the Setup
-
-Once all containers are up, you can test:
-
-```bash
-curl http://localhost:8763/producer/auth/test
-```
-
-If everything works correctly, you should get a test response from the authentication service.
-
----
-
-[[⬅️ Back to Home](https://chatgpt.com/c/Home)](Home)
-```
-
+### [🔙 BACK TO HOME](Home)
 ---
