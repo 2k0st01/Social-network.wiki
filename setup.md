@@ -1,7 +1,7 @@
 ```bash
 # 🚀 Setup & Run
 
-This guide will help you run the project locally using Docker and Docker Compose.  
+This guide will help you run the project locally using **Docker** and Docker Compose.  
 Make sure you have the required tools installed before starting.
 
 ---
@@ -12,6 +12,7 @@ Make sure you have the required tools installed before starting.
 - Maven 3.8+
 - Docker
 - Docker Compose
+```
 
 ---
 
