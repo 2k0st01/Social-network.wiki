@@ -843,4 +843,12 @@ X-User-Id, X-User-Email
 
 ---
 
+### ⚠️ Disclaimer
+
+> **Note:** This documentation is intended for educational purposes.  
+> Some example responses may be simplified or may not fully match the actual service output.  
+> Always refer to the code for the most accurate implementation details.
+
+---
+
 ### [⬅️ Back to Home](Home)
