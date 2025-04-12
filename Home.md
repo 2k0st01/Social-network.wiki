@@ -13,4 +13,3 @@ It’s designed for developers who already understand Java and Spring, and want 
 - 🧱 [Architecture](architecture)
 - 🔐 [Authentication Flow](authentication)
 - 🔧 [Services Breakdown](services)
-- 📘 [API Documentation](api-docs)
