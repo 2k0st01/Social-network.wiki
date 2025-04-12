@@ -10,7 +10,7 @@ It is intended as a **learning template** for developers who already know Java a
 
 - 🔐 Centralized authentication with JWT integration across all microservices  
 - 🖼 Users can create posts with photos stored on **AWS S3**  
-- 💬 Real-time messaging between users  
+- 💬 Messaging between users  
 - 📊 Dynamic user rating system based on follower activity  
 - ❤️ Ability to like and comment on posts  
 - 🔎 Follower-based news feed with sorting by date and rating
