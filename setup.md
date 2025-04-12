@@ -12,6 +12,7 @@ Make sure you have the required tools installed before starting.
 - Maven 3.8+
 - Docker
 - Docker Compose
+
 ```
 
 ---
