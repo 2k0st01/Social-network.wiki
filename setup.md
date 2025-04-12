@@ -66,4 +66,5 @@ Other services are accessible through the gateway and service discovery.
 ---
 
 ### [🔙 BACK TO HOME](Home)
+
 ---
