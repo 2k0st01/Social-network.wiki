@@ -1,7 +1,7 @@
 ```markdown
 # 🚀 Setup & Run
 
-This guide will help you run the project locally using **Docker** and **Docker Compose**.  
+This guide will help you run the project locally using Docker and Docker Compose.  
 Make sure you have the required tools installed before starting.
 
 ---
